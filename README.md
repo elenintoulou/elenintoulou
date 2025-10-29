@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="https://github.com/user-attachments/assets/1198fe68-975e-4065-b361-b12d6d63bec0" alt="Eleni Ntoulou Banner" width="700" />
-</p>
+</p> -->
 
 ---
 
