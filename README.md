@@ -1,16 +1,51 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1198fe68-975e-4065-b361-b12d6d63bec0" alt="Eleni Ntoulou Banner" width="700" />
+</p>
 
-<!--
-**elenintoulou/elenintoulou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🌿 Hi, I’m Eleni  
+From brewing beer to brewing code — thoughtful, steady progress every day.  
+Currently building full-stack applications and strengthening my backend foundations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Focus Areas  
+- Clean, readable code  
+- Layered architecture 
+- Spring Boot + Thymeleaf Web Apps  
+- Database design & SQL  
+- Sustainable, consistent learning
+
+---
+
+### 🛠️ Tech Stack
+
+**Backend**
+| Java | Spring Boot | Spring MVC | JPA / Hibernate | MySQL | SQL | C# |
+|---|---|---|---|---|---|---|
+| ![Java](https://skillicons.dev/icons?i=java) | ![Spring](https://skillicons.dev/icons?i=spring) | ☘️ | 🗄️ | ![MySQL](https://skillicons.dev/icons?i=mysql) | ![SQL](https://skillicons.dev/icons?i=postgres) | ![C#](https://skillicons.dev/icons?i=cs) |
+
+**Frontend**
+| HTML | CSS | JavaScript | Thymeleaf | Bootstrap |
+|---|---|---|---|---|
+| ![HTML](https://skillicons.dev/icons?i=html) | ![CSS](https://skillicons.dev/icons?i=css) | ![JavaScript](https://skillicons.dev/icons?i=javascript) | 🌿 | ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) |
+
+**Tools**
+| IntelliJ | Git | GitHub | VS Code |
+|---|---|---|---|
+| ![IntelliJ](https://skillicons.dev/icons?i=idea) | ![Git](https://skillicons.dev/icons?i=git) | ![GitHub](https://skillicons.dev/icons?i=github) | ![VSCode](https://skillicons.dev/icons?i=vscode) |
+---
+
+### 📌 Selected Projects  
+| Project | Description | Stack |
+|--------|-------------|------|
+| **ShareABite** *(in progress)* | Food sharing platform | Spring Boot + Thymeleaf + JPA |
+| **Clothing Shop App** | Console app with layered architecture | Java + DAO / DTO / Service / Mapper |
+| **Quote Generator** | Simple aesthetic website | HTML + CSS + JS |
+
+---
+
+### 🎯 Current Goal  
+Build real projects → Understand the *why* behind each layer → Move steadily toward clean, confident code.
+
